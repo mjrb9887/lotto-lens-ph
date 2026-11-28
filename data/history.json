@@ -1,9 +1,24 @@
 {
   "source": "PCSO LottoMatik and date-scoped publisher reports; see row provenance",
-  "updated_at": "2026-11-28T09:34:52+08:00",
+  "updated_at": "2026-11-29T05:50:59+08:00",
   "note": "Rolling 12-month history. Older draws are fetched on demand and are not stored in this file.",
   "games": {
     "6/42": [
+      {
+        "date": "2026-11-28",
+        "numbers": [
+          29,
+          38,
+          28,
+          5,
+          31,
+          19
+        ],
+        "jackpot": "₱13,948,813.62",
+        "winners": null,
+        "source_label": "GMA News Online",
+        "source": "https://www.gmanetwork.com/news/lotto/results-november-28-2026/"
+      },
       {
         "date": "2026-11-26",
         "numbers": [
@@ -4574,21 +4589,6 @@
         "winners": null,
         "source_label": "GMA News Online",
         "source": "https://www.gmanetwork.com/news/lotto/results-december-01-2025/"
-      },
-      {
-        "date": "2025-11-28",
-        "numbers": [
-          1,
-          5,
-          37,
-          31,
-          18,
-          19
-        ],
-        "jackpot": "₱8,910,000.00",
-        "winners": null,
-        "source_label": "GMA News Online",
-        "source": "https://www.gmanetwork.com/news/lotto/results-november-28-2025/"
       }
     ],
     "6/49": [
@@ -6887,6 +6887,21 @@
       }
     ],
     "6/55": [
+      {
+        "date": "2026-11-28",
+        "numbers": [
+          16,
+          28,
+          18,
+          29,
+          39,
+          31
+        ],
+        "jackpot": "₱45,181,655.48",
+        "winners": null,
+        "source_label": "GMA News Online",
+        "source": "https://www.gmanetwork.com/news/lotto/results-november-28-2026/"
+      },
       {
         "date": "2026-11-25",
         "numbers": [
@@ -11461,24 +11476,9 @@
         "winners": null,
         "source_label": "GMA News Online",
         "source": "https://www.gmanetwork.com/news/lotto/results-november-30-2025/"
-      },
-      {
-        "date": "2025-11-28",
-        "numbers": [
-          33,
-          41,
-          32,
-          48,
-          16,
-          38
-        ],
-        "jackpot": "₱148,988,345.00",
-        "winners": null,
-        "source_label": "GMA News Online",
-        "source": "https://www.gmanetwork.com/news/lotto/results-november-28-2025/"
       }
     ]
   },
   "retention_months": 12,
-  "retention_start": "2025-11-28"
+  "retention_start": "2025-11-29"
 }
