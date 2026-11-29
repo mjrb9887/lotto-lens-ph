@@ -21,13 +21,6 @@
         "6/55"
       ]
     },
-    "2025-11-29": {
-      "status": "retrieved",
-      "games": [
-        "6/42",
-        "6/55"
-      ]
-    },
     "2025-11-30": {
       "status": "retrieved",
       "games": [
@@ -2610,9 +2603,16 @@
         "6/42",
         "6/55"
       ]
+    },
+    "2026-11-29": {
+      "status": "retrieved",
+      "games": [
+        "6/49",
+        "6/58"
+      ]
     }
   },
-  "updated_at": "2026-11-29T07:52:45+08:00",
-  "retention_start": "2025-11-29",
+  "updated_at": "2026-11-30T05:54:22+08:00",
+  "retention_start": "2025-11-30",
   "note": "Retrieved means a date-scoped report was parsed; it does not guarantee every scheduled game is present."
 }
