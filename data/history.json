@@ -1,9 +1,24 @@
 {
   "source": "PCSO LottoMatik and date-scoped publisher reports; see row provenance",
-  "updated_at": "2026-12-01T16:39:49+08:00",
+  "updated_at": "2026-12-02T20:37:07+08:00",
   "note": "Rolling 12-month history. Older draws are fetched on demand and are not stored in this file.",
   "games": {
     "6/42": [
+      {
+        "date": "2026-12-01",
+        "numbers": [
+          28,
+          34,
+          21,
+          22,
+          7,
+          35
+        ],
+        "jackpot": "₱17,439,196.72",
+        "winners": null,
+        "source_label": "GMA News Online",
+        "source": "https://www.gmanetwork.com/news/lotto/results-december-01-2026/"
+      },
       {
         "date": "2026-11-28",
         "numbers": [
@@ -4574,24 +4589,24 @@
         "winners": null,
         "source_label": "GMA News Online",
         "source": "https://www.gmanetwork.com/news/lotto/results-december-03-2025/"
-      },
-      {
-        "date": "2025-12-01",
-        "numbers": [
-          22,
-          7,
-          1,
-          12,
-          28,
-          37
-        ],
-        "jackpot": "₱8,910,000.00",
-        "winners": null,
-        "source_label": "GMA News Online",
-        "source": "https://www.gmanetwork.com/news/lotto/results-december-01-2025/"
       }
     ],
     "6/49": [
+      {
+        "date": "2026-12-01",
+        "numbers": [
+          15,
+          29,
+          8,
+          43,
+          27,
+          10
+        ],
+        "jackpot": "₱153,271,618.00",
+        "winners": null,
+        "source_label": "GMA News Online",
+        "source": "https://www.gmanetwork.com/news/lotto/results-december-01-2026/"
+      },
       {
         "date": "2026-11-29",
         "numbers": [
@@ -9166,24 +9181,24 @@
         "winners": null,
         "source_label": "GMA News Online",
         "source": "https://www.gmanetwork.com/news/lotto/results-december-03-2025/"
-      },
-      {
-        "date": "2025-12-01",
-        "numbers": [
-          38,
-          41,
-          42,
-          2,
-          5,
-          49
-        ],
-        "jackpot": "₱165,699,861.80",
-        "winners": null,
-        "source_label": "GMA News Online",
-        "source": "https://www.gmanetwork.com/news/lotto/results-december-01-2025/"
       }
     ],
     "6/58": [
+      {
+        "date": "2026-12-01",
+        "numbers": [
+          42,
+          37,
+          24,
+          33,
+          20,
+          39
+        ],
+        "jackpot": "₱632,290,637.16",
+        "winners": null,
+        "source_label": "GMA News Online",
+        "source": "https://www.gmanetwork.com/news/lotto/results-december-01-2026/"
+      },
       {
         "date": "2026-11-29",
         "numbers": [
@@ -11480,5 +11495,5 @@
     ]
   },
   "retention_months": 12,
-  "retention_start": "2025-12-01"
+  "retention_start": "2025-12-02"
 }
