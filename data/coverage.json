@@ -2611,7 +2611,7 @@
       ]
     }
   },
-  "updated_at": "2026-12-13T13:42:28+08:00",
+  "updated_at": "2026-12-13T15:40:48+08:00",
   "retention_start": "2025-12-13",
   "note": "Retrieved means a date-scoped report was parsed; it does not guarantee every scheduled game is present."
 }
