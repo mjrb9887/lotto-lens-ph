@@ -1,6 +1,6 @@
 {
   "source": "PCSO LottoMatik and date-scoped publisher reports; see row provenance",
-  "updated_at": "2026-12-14T16:08:43+08:00",
+  "updated_at": "2026-12-15T19:38:19+08:00",
   "note": "Rolling 12-month history. Older draws are fetched on demand and are not stored in this file.",
   "games": {
     "6/42": [
@@ -2269,6 +2269,21 @@
       }
     ],
     "6/45": [
+      {
+        "date": "2026-12-14",
+        "numbers": [
+          31,
+          9,
+          15,
+          20,
+          27,
+          38
+        ],
+        "jackpot": "₱29,755,946.54",
+        "winners": null,
+        "source_label": "GMA News Online",
+        "source": "https://www.gmanetwork.com/news/lotto/results-december-14-2026/"
+      },
       {
         "date": "2026-12-11",
         "numbers": [
@@ -6854,24 +6869,24 @@
         "winners": null,
         "source_label": "GMA News Online",
         "source": "https://www.gmanetwork.com/news/lotto/results-december-16-2025/"
-      },
-      {
-        "date": "2025-12-14",
-        "numbers": [
-          42,
-          43,
-          37,
-          9,
-          45,
-          36
-        ],
-        "jackpot": "₱51,519,188.20",
-        "winners": null,
-        "source_label": "GMA News Online",
-        "source": "https://www.gmanetwork.com/news/lotto/results-december-14-2025/"
       }
     ],
     "6/55": [
+      {
+        "date": "2026-12-14",
+        "numbers": [
+          29,
+          18,
+          37,
+          15,
+          17,
+          12
+        ],
+        "jackpot": "₱45,775,787.07",
+        "winners": null,
+        "source_label": "GMA News Online",
+        "source": "https://www.gmanetwork.com/news/lotto/results-december-14-2026/"
+      },
       {
         "date": "2026-12-12",
         "numbers": [
@@ -11446,24 +11461,9 @@
         "winners": null,
         "source_label": "GMA News Online",
         "source": "https://www.gmanetwork.com/news/lotto/results-december-16-2025/"
-      },
-      {
-        "date": "2025-12-14",
-        "numbers": [
-          49,
-          43,
-          14,
-          6,
-          18,
-          19
-        ],
-        "jackpot": "₱49,500,000.00",
-        "winners": null,
-        "source_label": "GMA News Online",
-        "source": "https://www.gmanetwork.com/news/lotto/results-december-14-2025/"
       }
     ]
   },
   "retention_months": 12,
-  "retention_start": "2025-12-14"
+  "retention_start": "2025-12-15"
 }
