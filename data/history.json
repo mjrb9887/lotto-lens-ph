@@ -1,6 +1,6 @@
 {
   "source": "PCSO LottoMatik and date-scoped publisher reports; see row provenance",
-  "updated_at": "2026-12-21T05:52:13+08:00",
+  "updated_at": "2026-12-22T06:11:46+08:00",
   "note": "Rolling 12-month history. Older draws are fetched on demand and are not stored in this file.",
   "games": {
     "6/42": [
@@ -6854,21 +6854,6 @@
         "winners": null,
         "source_label": "GMA News Online",
         "source": "https://www.gmanetwork.com/news/lotto/results-december-23-2025/"
-      },
-      {
-        "date": "2025-12-21",
-        "numbers": [
-          24,
-          49,
-          6,
-          21,
-          4,
-          33
-        ],
-        "jackpot": "₱65,546,126.00",
-        "winners": null,
-        "source_label": "GMA News Online",
-        "source": "https://www.gmanetwork.com/news/lotto/results-december-21-2025/"
       }
     ],
     "6/55": [
@@ -11446,24 +11431,9 @@
         "winners": null,
         "source_label": "GMA News Online",
         "source": "https://www.gmanetwork.com/news/lotto/results-december-23-2025/"
-      },
-      {
-        "date": "2025-12-21",
-        "numbers": [
-          8,
-          42,
-          51,
-          14,
-          17,
-          49
-        ],
-        "jackpot": "₱49,500,000.00",
-        "winners": null,
-        "source_label": "GMA News Online",
-        "source": "https://www.gmanetwork.com/news/lotto/results-december-21-2025/"
       }
     ]
   },
   "retention_months": 12,
-  "retention_start": "2025-12-21"
+  "retention_start": "2025-12-22"
 }
