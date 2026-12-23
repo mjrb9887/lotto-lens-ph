@@ -1,6 +1,6 @@
 {
   "source": "PCSO LottoMatik and date-scoped publisher reports; see row provenance",
-  "updated_at": "2026-12-23T07:27:29+08:00",
+  "updated_at": "2026-12-24T04:07:54+08:00",
   "note": "Rolling 12-month history. Older draws are fetched on demand and are not stored in this file.",
   "games": {
     "6/42": [
@@ -2266,21 +2266,6 @@
         "winners": null,
         "source_label": "GMA News Online",
         "source": "https://www.gmanetwork.com/news/lotto/results-december-25-2025/"
-      },
-      {
-        "date": "2025-12-23",
-        "numbers": [
-          20,
-          2,
-          29,
-          31,
-          19,
-          12
-        ],
-        "jackpot": "₱9,716,215.40",
-        "winners": null,
-        "source_label": "GMA News Online",
-        "source": "https://www.gmanetwork.com/news/lotto/results-december-23-2025/"
       }
     ],
     "6/45": [
@@ -6869,21 +6854,6 @@
         "winners": null,
         "source_label": "GMA News Online",
         "source": "https://www.gmanetwork.com/news/lotto/results-december-25-2025/"
-      },
-      {
-        "date": "2025-12-23",
-        "numbers": [
-          12,
-          10,
-          41,
-          16,
-          4,
-          27
-        ],
-        "jackpot": "₱70,588,118.90",
-        "winners": null,
-        "source_label": "GMA News Online",
-        "source": "https://www.gmanetwork.com/news/lotto/results-december-23-2025/"
       }
     ],
     "6/55": [
@@ -11461,24 +11431,9 @@
         "winners": null,
         "source_label": "GMA News Online",
         "source": "https://www.gmanetwork.com/news/lotto/results-december-26-2025/"
-      },
-      {
-        "date": "2025-12-23",
-        "numbers": [
-          6,
-          43,
-          54,
-          12,
-          11,
-          13
-        ],
-        "jackpot": "₱49,500,000.00",
-        "winners": null,
-        "source_label": "GMA News Online",
-        "source": "https://www.gmanetwork.com/news/lotto/results-december-23-2025/"
       }
     ]
   },
   "retention_months": 12,
-  "retention_start": "2025-12-23"
+  "retention_start": "2025-12-24"
 }
