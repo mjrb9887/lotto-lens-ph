@@ -1,9 +1,24 @@
 {
   "source": "PCSO LottoMatik and date-scoped publisher reports; see row provenance",
-  "updated_at": "2026-12-30T05:28:38+08:00",
+  "updated_at": "2026-12-30T07:52:49+08:00",
   "note": "Rolling 12-month history. Older draws are fetched on demand and are not stored in this file.",
   "games": {
     "6/42": [
+      {
+        "date": "2026-12-29",
+        "numbers": [
+          27,
+          36,
+          37,
+          5,
+          6,
+          12
+        ],
+        "jackpot": "₱14,836,892.34",
+        "winners": null,
+        "source_label": "GMA News Online",
+        "source": "https://www.gmanetwork.com/news/lotto/results-december-29-2026/"
+      },
       {
         "date": "2026-12-26",
         "numbers": [
@@ -4562,6 +4577,21 @@
       }
     ],
     "6/49": [
+      {
+        "date": "2026-12-29",
+        "numbers": [
+          8,
+          18,
+          29,
+          45,
+          39,
+          7
+        ],
+        "jackpot": "₱36,081,026.02",
+        "winners": null,
+        "source_label": "GMA News Online",
+        "source": "https://www.gmanetwork.com/news/lotto/results-december-29-2026/"
+      },
       {
         "date": "2026-12-27",
         "numbers": [
@@ -9139,6 +9169,21 @@
       }
     ],
     "6/58": [
+      {
+        "date": "2026-12-29",
+        "numbers": [
+          51,
+          45,
+          13,
+          36,
+          14,
+          41
+        ],
+        "jackpot": "₱500,394,764.72",
+        "winners": null,
+        "source_label": "GMA News Online",
+        "source": "https://www.gmanetwork.com/news/lotto/results-december-29-2026/"
+      },
       {
         "date": "2026-12-27",
         "numbers": [
