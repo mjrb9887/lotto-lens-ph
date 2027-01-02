@@ -1,9 +1,24 @@
 {
   "source": "PCSO LottoMatik and date-scoped publisher reports; see row provenance",
-  "updated_at": "2027-01-02T07:58:06+08:00",
+  "updated_at": "2027-01-03T03:37:22+08:00",
   "note": "Rolling 12-month history. Older draws are fetched on demand and are not stored in this file.",
   "games": {
     "6/42": [
+      {
+        "date": "2027-01-02",
+        "numbers": [
+          30,
+          4,
+          2,
+          12,
+          20,
+          37
+        ],
+        "jackpot": "₱22,525,253.64",
+        "winners": null,
+        "source_label": "GMA News Online",
+        "source": "https://www.gmanetwork.com/news/lotto/results-january-02-2027/"
+      },
       {
         "date": "2026-12-31",
         "numbers": [
@@ -4559,21 +4574,6 @@
         "winners": null,
         "source_label": "GMA News Online",
         "source": "https://www.gmanetwork.com/news/lotto/results-january-05-2026/"
-      },
-      {
-        "date": "2026-01-02",
-        "numbers": [
-          44,
-          21,
-          19,
-          10,
-          18,
-          11
-        ],
-        "jackpot": "₱14,435,567.00",
-        "winners": null,
-        "source_label": "GMA News Online",
-        "source": "https://www.gmanetwork.com/news/lotto/results-january-02-2026/"
       }
     ],
     "6/49": [
@@ -6872,6 +6872,21 @@
       }
     ],
     "6/55": [
+      {
+        "date": "2027-01-02",
+        "numbers": [
+          18,
+          14,
+          9,
+          47,
+          53,
+          46
+        ],
+        "jackpot": "₱85,564,640.55",
+        "winners": null,
+        "source_label": "GMA News Online",
+        "source": "https://www.gmanetwork.com/news/lotto/results-january-02-2027/"
+      },
       {
         "date": "2026-12-30",
         "numbers": [
@@ -11446,24 +11461,9 @@
         "winners": null,
         "source_label": "GMA News Online",
         "source": "https://www.gmanetwork.com/news/lotto/results-january-04-2026/"
-      },
-      {
-        "date": "2026-01-02",
-        "numbers": [
-          44,
-          56,
-          17,
-          24,
-          30,
-          53
-        ],
-        "jackpot": "₱202,600,000.00",
-        "winners": null,
-        "source_label": "GMA News Online",
-        "source": "https://www.gmanetwork.com/news/lotto/results-january-02-2026/"
       }
     ]
   },
   "retention_months": 12,
-  "retention_start": "2026-01-02"
+  "retention_start": "2026-01-03"
 }
